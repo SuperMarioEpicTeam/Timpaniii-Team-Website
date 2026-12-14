@@ -295,3 +295,87 @@ main.sol {
 @media (max-width: 40rem) {
   .carte-direct, .carte-fondateurs, .carte-admin, .carte-concours { transform: none; }
 }
+
+
+/* ---------- Contest results ---------- */
+.resultats {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding-top: clamp(1.5rem, 4vw, 3rem);
+}
+.resultats > h2 {
+  margin: 0 0 0.35em;
+  color: var(--papier);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: normal;
+  text-align: center;
+  text-shadow: 0 0.09em 0 var(--sol-fonce);
+}
+.intro-resultats, .note-resultats {
+  max-width: 58rem;
+  margin: 0 auto 1.2rem;
+  text-align: center;
+}
+.classement {
+  max-width: 42rem;
+  margin: 1.5rem auto 2rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+.classement li {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr auto;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 1rem;
+  color: var(--encre);
+  background: var(--papier);
+  border: 0.16em solid var(--encre);
+  border-radius: 0.7rem;
+  box-shadow: 0.25rem 0.3rem 0 var(--sol-fonce);
+}
+.classement .place { color: var(--rouille); }
+.classement strong { white-space: nowrap; }
+.avis-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+}
+.avis {
+  padding: 1.2rem;
+  color: var(--encre);
+  background: var(--papier);
+  border: 0.16em solid var(--encre);
+  border-radius: 0.8rem;
+  box-shadow: 0.3rem 0.35rem 0 var(--sol-fonce);
+}
+.avis h3 {
+  margin: 0 0 0.7rem;
+  color: var(--rouille);
+  font-size: 1.45rem;
+  font-weight: normal;
+}
+.avis h3 span { display: block; font-size: 0.85em; }
+.avis p { margin: 0.65rem 0 0; font-size: 0.95em; line-height: 1.35; }
+.avis p strong { color: var(--rouille); }
+.titre-avis { margin-top: 2rem !important; }
+.note-resultats a { color: var(--papier); }
+.next-news {
+  max-width: 58rem;
+  margin: 2.5rem auto 0;
+  padding: 1.4rem;
+  text-align: center;
+  color: var(--encre);
+  background: var(--orange);
+  border: 0.18em solid var(--encre);
+  border-radius: 0.9rem;
+  box-shadow: 0.35rem 0.4rem 0 var(--sol-fonce);
+}
+.next-news h2 { margin: 0 0 0.4rem; color: var(--encre); font-size: 1.8rem; }
+.next-news p { margin: 0; }
+@media (max-width: 34rem) {
+  .classement li { grid-template-columns: 3.5rem 1fr auto; gap: 0.45rem; padding: 0.65rem; }
+}
